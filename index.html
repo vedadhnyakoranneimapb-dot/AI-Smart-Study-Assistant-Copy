@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Smart Study Assistant</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><div class="brand">✦ AI Smart Study Assistant</div><div class="tagline">Learn • Practise • Grow | SDG 4: Quality Education</div></header>
+<main>
+<section class="intro"><p class="eyebrow">YOUR LEARNING COMPANION</p><h1>Ask. Learn. Grow.</h1>
+<p>Ask study questions from different subjects and get instant learning support.</p></section>
+<section class="chat-card">
+<div class="chat-title"><span class="dot"></span> Study Chatbot <span class="online">READY</span><button id="clear" class="clear">Clear chat</button></div>
+<div id="chat" class="chat" aria-live="polite">
+<div class="message bot"><b>Assistant</b><br>Hello! I can help with C, HTML, JavaScript, Python, SQL, DBMS, Maths, Science, English, Computer Basics, and study tips.</div>
+</div>
+<form id="chat-form"><input id="question" type="text" placeholder="Type your question here..." autocomplete="off" required><button id="send" type="submit">Send ↑</button></form>
+<div class="suggestions">
+<button class="suggestion" data-q="What is a variable in C?">C Programming</button>
+<button class="suggestion" data-q="What is HTML?">HTML</button>
+<button class="suggestion" data-q="What is SQL?">SQL</button>
+<button class="suggestion" data-q="Explain photosynthesis">Science</button>
+<button class="suggestion" data-q="Give me study tips">Study Tips</button>
+</div></section>
+<section class="features"><h2>Explore Learning Topics</h2><div class="feature-grid">
+<article><span>⌘</span><h3>C Programming</h3><p>Variables, loops, arrays and functions.</p></article>
+<article><span>‹/›</span><h3>Web Development</h3><p>HTML and JavaScript basics.</p></article>
+<article><span>▤</span><h3>SQL & DBMS</h3><p>Database concepts and commands.</p></article>
+<article><span>∑</span><h3>Mathematics</h3><p>Fractions, percentage and formulas.</p></article>
+<article><span>⚛</span><h3>Science</h3><p>Basic science concepts.</p></article>
+<article><span>文</span><h3>English</h3><p>Grammar and vocabulary.</p></article>
+<article><span>▣</span><h3>Computer Basics</h3><p>Hardware, software and internet.</p></article>
+<article><span>✎</span><h3>Exam Preparation</h3><p>Study tips and revision support.</p></article>
+</div></section><footer>Educational prototype created for Sustainable Development Goal 4.</footer>
+</main><script src="{{ url_for('static', filename='script.js') }}"></script></body></html>

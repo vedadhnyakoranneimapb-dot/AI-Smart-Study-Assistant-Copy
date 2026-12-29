@@ -1,0 +1,300 @@
+{
+  "greeting": {
+    "examples": [
+      "hello",
+      "hi",
+      "hey",
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "namaste",
+      "hello chatbot",
+      "are you there"
+    ],
+    "responses": [
+      "Hello! Welcome to AI Smart Study Assistant. What would you like to learn?",
+      "Hi! Ask me a question from your favourite subject.",
+      "Namaste! I am ready to help you study."
+    ]
+  },
+  "c_programming": {
+    "examples": [
+      "what is c language",
+      "what is a variable in c",
+      "explain data types in c",
+      "what is printf",
+      "what is scanf",
+      "what is a loop in c",
+      "explain for loop",
+      "explain while loop",
+      "what is do while loop",
+      "what is an array in c",
+      "what is a function in c",
+      "what is recursion",
+      "what is a pointer",
+      "what is a structure in c",
+      "difference between break and continue",
+      "what is switch statement",
+      "what is if else",
+      "what is a string in c",
+      "what is an operator in c",
+      "what is a header file"
+    ],
+    "responses": [
+      "C is a general-purpose programming language used to develop system software and applications.",
+      "A variable is a named memory location used to store a value. Example: int age = 18;",
+      "Common C data types are int for integers, float for decimal values, char for a character, and double for more precise decimal values.",
+      "printf() displays output on the screen, while scanf() accepts input from the user.",
+      "A loop repeats a set of statements. C provides for, while, and do-while loops.",
+      "A function is a reusable block of code that performs a specific task.",
+      "An array stores multiple values of the same data type under one name.",
+      "break exits a loop or switch. continue skips the current loop iteration and moves to the next one.",
+      "An if-else statement chooses between two blocks depending on whether a condition is true or false.",
+      "A pointer is a variable that stores the memory address of another variable."
+    ]
+  },
+  "html": {
+    "examples": [
+      "what is html",
+      "what is a tag in html",
+      "what is an html element",
+      "how to create a link in html",
+      "how to add image in html",
+      "what is a form in html",
+      "what is a table in html",
+      "what is html heading",
+      "what is paragraph tag",
+      "what is the br tag",
+      "what is the title tag",
+      "difference between html and css"
+    ],
+    "responses": [
+      "HTML stands for HyperText Markup Language. It is used to create the structure of web pages.",
+      "An HTML tag is a keyword inside angle brackets, such as <p> or <h1>.",
+      "The <a> tag creates a link. Example: <a href='https://example.com'>Visit</a>.",
+      "The <img> tag displays an image. Example: <img src='photo.jpg' alt='Photo'>.",
+      "HTML forms collect user input using elements such as input, label, and button.",
+      "HTML creates webpage structure, while CSS controls its appearance and layout."
+    ]
+  },
+  "javascript": {
+    "examples": [
+      "what is javascript",
+      "what is a javascript variable",
+      "what is a function in javascript",
+      "what is an array in javascript",
+      "what is a loop in javascript",
+      "what is prompt in javascript",
+      "what is alert in javascript",
+      "what is dom",
+      "what is onclick",
+      "what is type conversion in javascript"
+    ],
+    "responses": [
+      "JavaScript is a programming language that adds interaction and dynamic behaviour to web pages.",
+      "A JavaScript function is a reusable block of code. Example: function greet(){ alert('Hello'); }",
+      "An array stores multiple values in one variable. Example: let fruits = ['apple', 'mango'];",
+      "prompt() asks the user to enter a value, while alert() displays a message.",
+      "The DOM (Document Object Model) represents a webpage so JavaScript can read and change its content."
+    ]
+  },
+  "python": {
+    "examples": [
+      "what is python",
+      "what is indentation in python",
+      "how to print in python",
+      "what is a list in python",
+      "what is a dictionary in python",
+      "what is a function in python",
+      "what is a comment in python",
+      "what is a loop in python"
+    ],
+    "responses": [
+      "Python is a high-level programming language known for its readable and beginner-friendly syntax.",
+      "print() displays output in Python. Example: print('Hello World').",
+      "Indentation means spaces at the beginning of a line. Python uses indentation to define code blocks.",
+      "A list stores multiple items in order. Example: fruits = ['apple', 'mango'].",
+      "A function is defined using the def keyword in Python."
+    ]
+  },
+  "sql_dbms": {
+    "examples": [
+      "what is sql",
+      "what is dbms",
+      "what is a database",
+      "what is a table in sql",
+      "what is primary key",
+      "what is foreign key",
+      "what is ddl",
+      "what is dml",
+      "what is select command",
+      "what is insert command",
+      "what is update command",
+      "what is delete command",
+      "what are aggregate functions",
+      "what is normalization",
+      "what is er diagram",
+      "what is a record in database"
+    ],
+    "responses": [
+      "SQL stands for Structured Query Language. It is used to create, read, update, and delete data in relational databases.",
+      "DBMS stands for Database Management System. It helps users store, organise, retrieve, and manage data.",
+      "A primary key uniquely identifies each record in a table.",
+      "A foreign key is a field that links one table to the primary key of another table.",
+      "DDL means Data Definition Language. Common commands are CREATE, ALTER, and DROP.",
+      "DML means Data Manipulation Language. Common commands are INSERT, UPDATE, and DELETE.",
+      "SELECT retrieves data from a table. Example: SELECT * FROM Student;",
+      "Normalization organises database tables to reduce unnecessary duplication and improve consistency.",
+      "An ER diagram visually represents entities, attributes, and relationships in a database."
+    ]
+  },
+  "mathematics": {
+    "examples": [
+      "what is addition",
+      "what is subtraction",
+      "what is multiplication",
+      "what is division",
+      "what is a fraction",
+      "what is percentage",
+      "how to calculate average",
+      "what is algebra",
+      "what is perimeter",
+      "what is area of circle",
+      "what is a prime number",
+      "what is an even number",
+      "what is an odd number",
+      "what is square",
+      "what is square root"
+    ],
+    "responses": [
+      "Addition combines two or more numbers. Example: 4 + 3 = 7.",
+      "A percentage is a number expressed out of 100. For example, 25% means 25 out of 100.",
+      "Average = Sum of all values ÷ Number of values.",
+      "The area of a circle is π × r², where r is the radius.",
+      "A prime number is a whole number greater than 1 that has exactly two factors: 1 and itself.",
+      "An even number is divisible by 2. An odd number is not divisible by 2."
+    ]
+  },
+  "science": {
+    "examples": [
+      "what is photosynthesis",
+      "what is gravity",
+      "what is an atom",
+      "what is a molecule",
+      "what is water cycle",
+      "what is solar energy",
+      "what is force",
+      "what is energy",
+      "what is evaporation",
+      "what is condensation",
+      "what is the human heart",
+      "what is the solar system"
+    ],
+    "responses": [
+      "Photosynthesis is the process by which green plants use sunlight, water, and carbon dioxide to prepare food.",
+      "Gravity is the force of attraction between objects that have mass.",
+      "An atom is the basic unit of an element.",
+      "Evaporation is the change of a liquid into vapour. Condensation is the change of vapour into liquid.",
+      "Solar energy is energy received from the Sun and can be converted into electricity or heat."
+    ]
+  },
+  "english": {
+    "examples": [
+      "what is a noun",
+      "what is a pronoun",
+      "what is a verb",
+      "what is an adjective",
+      "what is an adverb",
+      "what is a sentence",
+      "what is a synonym",
+      "what is an antonym",
+      "what is a preposition",
+      "what is a conjunction",
+      "what is a punctuation mark",
+      "what is past tense"
+    ],
+    "responses": [
+      "A noun names a person, place, thing, or idea.",
+      "A pronoun is a word used instead of a noun, such as he, she, it, or they.",
+      "A verb expresses an action or state, such as run, write, or is.",
+      "An adjective describes a noun, for example: a bright student.",
+      "An adverb describes a verb, adjective, or another adverb.",
+      "A synonym is a word with a similar meaning. An antonym is a word with an opposite meaning."
+    ]
+  },
+  "computer_basics": {
+    "examples": [
+      "what is a computer",
+      "what is hardware",
+      "what is software",
+      "what is an operating system",
+      "what is ram",
+      "what is rom",
+      "what is cpu",
+      "what is input device",
+      "what is output device",
+      "what is a file",
+      "what is a folder",
+      "what is internet",
+      "what is a browser",
+      "what is an algorithm"
+    ],
+    "responses": [
+      "A computer is an electronic device that accepts data, processes it, stores it, and produces information.",
+      "Hardware refers to the physical parts of a computer. Software is a set of programs or instructions.",
+      "An operating system manages computer hardware and software resources. Examples include Linux, Windows, and Android.",
+      "CPU stands for Central Processing Unit. It processes instructions and performs calculations.",
+      "RAM is temporary working memory. Its contents are usually lost when power is switched off.",
+      "An algorithm is a step-by-step procedure for solving a problem."
+    ]
+  },
+  "study_tips": {
+    "examples": [
+      "give me study tips",
+      "how to prepare for exams",
+      "how to manage study time",
+      "make a study timetable",
+      "how to concentrate",
+      "how to revise lessons",
+      "how to avoid distractions",
+      "how to take notes",
+      "how to improve memory"
+    ],
+    "responses": [
+      "Set a small study goal, study in focused sessions, take short breaks, and revise regularly.",
+      "Make a realistic timetable. Give more time to difficult topics and keep time for revision.",
+      "After studying a topic, explain it in your own words and practise a few questions.",
+      "Keep your phone and other distractions away during your planned study time."
+    ]
+  },
+  "exam_help": {
+    "examples": [
+      "how to write exam answers",
+      "how to prepare short notes",
+      "how to improve presentation in exams",
+      "what should I do before exam",
+      "how to manage exam time"
+    ],
+    "responses": [
+      "Read the question carefully, write a clear answer, use headings where useful, and check your work if time allows.",
+      "Make short notes with headings, definitions, key points, and small examples.",
+      "Before an exam, revise key topics, prepare your stationery, and get enough rest."
+    ]
+  },
+  "thanks": {
+    "examples": [
+      "thank you",
+      "thanks",
+      "thank you so much",
+      "that was helpful",
+      "good job",
+      "bye",
+      "goodbye"
+    ],
+    "responses": [
+      "You're welcome! Keep learning and practising.",
+      "Happy to help. All the best with your studies!",
+      "Goodbye! Have a productive day."
+    ]
+  }
+}
